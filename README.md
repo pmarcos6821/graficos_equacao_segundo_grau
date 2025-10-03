@@ -1,0 +1,1 @@
+# graficos_equacao_segundo_grau
